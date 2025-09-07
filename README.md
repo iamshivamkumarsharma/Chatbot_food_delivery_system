@@ -46,5 +46,5 @@ ngrok http 8000
 
 ---
 
-## ❤️ Final Note  
-Made with love by **Shivam**
+##  
+Made with ❤️ by **Shivam**
